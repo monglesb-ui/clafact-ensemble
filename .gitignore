@@ -1,0 +1,15 @@
+# 비밀키 (절대 커밋 금지)
+.env
+
+# 원본 뉴스 데이터 (저작권 있는 기사 전문, 89MB) - 별도 보관
+news_data/
+
+# 규칙 파이프라인 재실행 시 자동 재생성되는 대용량 중간 산출물
+ensemble/data/
+
+# KOSIS API 응답 캐시 (재실행 시 자동 재생성)
+ensemble/kosis_cache/
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
